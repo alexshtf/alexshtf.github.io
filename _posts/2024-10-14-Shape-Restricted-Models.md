@@ -546,6 +546,8 @@ In this post we saw an interesting combination of neural networks with Bernstein
 
 The idea of constraining coefficients of a function in a given basis to constrain its shape works not only for Bernstein polynomials, but also for the [B-Spline basis](https://en.wikipedia.org/wiki/B-spline)[^8]. Probably also for a variety of other 'shape-preserving' bases that I never heard about. So you're welcome to try this idea with those bases as well, if you believe they suit your needs. 
 
+**Update (December 2026).** I recently published [TorchCurves](https://github.com/alexshtf/torchcurves), a library for differentiable B-Spline curves in pytorch, and here is an [implementation](https://torchcurves.readthedocs.io/en/stable/examples/monotone_functions.html) of the auction example from the introduction using B-splines from its docs.
+
 An interesting variation could be designing a polynomial that is monotonic, non-negative, convex or concave over the entire real line $$(-\infty, \infty)$$. There is an interesting theorem that dates back to Hilbert's 1888 paper[^6], that any polynomial $$p(z)$$ of degree $$2d$$ is non-negative over the entire real line if and only if it is a sum of squares of polynomials. Alternatively, this can be phrased as the existance of a positive-semidefinite matrix $$\mathbf{P} \in \mathbb{R}^{d \times d}$$ such that the polynomial can be written as
 
 $$
