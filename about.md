@@ -36,6 +36,8 @@ title: About me
   ([paper]({{ "/assets/geosemantic.pdf" | absolute_url }}), [paper supplemental]({{ "/assets/geosemantic_supplemental.pdf" | absolute_url }}), [video](https://www.youtube.com/watch?v=YsqdFFU6T2c))
 
 ## Academic service
+- Reviewer, ICLR 2027
+- Reviewer, NeurIPS 2026
 - Reviewer, KDD 2025
 - Area Chair, The Web Conference 2025
 - Reviewer, ICLR 2025
